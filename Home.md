@@ -1,3 +1,5 @@
+[TOC]
+
 Welcome to the xstarcd.github.io wiki!
 
 ## http://xstarcd.github.io/
